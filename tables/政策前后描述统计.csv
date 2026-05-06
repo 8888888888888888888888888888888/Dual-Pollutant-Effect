@@ -1,0 +1,5 @@
+﻿,PM2.5,PM2.5,PM2.5,O3,O3,O3,temperature,temperature,temperature,tmax,tmax,tmax,tmin,tmin,tmin,precipitation,precipitation,precipitation,windspeed,windspeed,windspeed,humidity,humidity,humidity,pressure,pressure,pressure
+,mean,std,median,mean,std,median,mean,std,median,mean,std,median,mean,std,median,mean,std,median,mean,std,median,mean,std,median,mean,std,median
+政策阶段,,,,,,,,,,,,,,,,,,,,,,,,,,,
+政策前,44.9584,10.5193,44.9962,81.1957,16.0193,84.0162,7.6876,9.8737,8.9992,13.6946,9.7265,15.2556,1.8025,10.0514,2.8762,1.4037,1.3655,0.9203,2.2937,0.3998,2.2353,59.0521,6.4771,59.5685,839.604,6.4777,839.884
+政策后,34.8914,12.7998,33.2336,91.8589,19.3019,92.0757,7.9962,9.821,8.9761,13.8282,9.6372,14.9425,2.2985,9.9775,2.9769,1.5979,1.4545,1.1891,2.4279,0.3753,2.3827,58.7775,6.5564,59.2685,839.8066,6.0958,839.9678
